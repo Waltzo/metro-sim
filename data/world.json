@@ -1,0 +1,16 @@
+{
+  "stations": [
+    { "id": "seoul-station", "name": "서울역", "lines": [1, 4], "population": 900 },
+    { "id": "city-hall", "name": "시청", "lines": [1, 2], "population": 700 },
+    { "id": "chungjeongno", "name": "충정로", "lines": [2, 5], "population": 400 },
+    { "id": "jongno3ga", "name": "종로3가", "lines": [1, 3, 5], "population": 600 },
+    { "id": "euljiro3ga", "name": "을지로3가", "lines": [2, 3], "population": 400 }
+  ],
+  "edges": [
+    { "a": "seoul-station", "b": "city-hall", "hours": 1 },
+    { "a": "city-hall", "b": "chungjeongno", "hours": 1 },
+    { "a": "city-hall", "b": "jongno3ga", "hours": 2 },
+    { "a": "city-hall", "b": "euljiro3ga", "hours": 2 },
+    { "a": "jongno3ga", "b": "euljiro3ga", "hours": 1 }
+  ]
+}
